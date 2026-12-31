@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
   "serialNumber": "urn:uuid:eab46871-7579-408a-b39d-530d73b53b0c",
-  "version": 26,
+  "version": 27,
   "metadata": {
-    "timestamp": "2026-12-24T06:47:35Z",
+    "timestamp": "2026-12-31T06:48:53Z",
     "authors": [
       {
         "name": "asanderson/dual-boot"
